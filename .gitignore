@@ -1,0 +1,6 @@
+waste_classifier.keras
+ai_env/
+__pycache__/
+.DS_Store
+*.log
+*.ipynb_checkpoints/
